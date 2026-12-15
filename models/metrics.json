@@ -1,0 +1,230 @@
+{
+  "generated_at": "2026-12-15T13:45:34+00:00",
+  "sklearn_version": "1.7.2",
+  "n_rows": 10000,
+  "n_train": 8000,
+  "n_test": 2000,
+  "features": [
+    "Age",
+    "Coffee_Intake",
+    "Sleep_Hours",
+    "BMI",
+    "Heart_Rate",
+    "Physical_Activity_Hours",
+    "Gender"
+  ],
+  "numeric_features": [
+    "Age",
+    "Coffee_Intake",
+    "Sleep_Hours",
+    "BMI",
+    "Heart_Rate",
+    "Physical_Activity_Hours"
+  ],
+  "categorical_features": [
+    "Gender"
+  ],
+  "targets": [
+    "Sleep_Quality",
+    "Stress_Level"
+  ],
+  "shipped_model": "Random Forest (200 trees, max_depth=10, min_samples_leaf=2)",
+  "shipped": {
+    "targets": {
+      "Sleep_Quality": {
+        "accuracy": 0.97,
+        "macro_f1": 0.962590203951579,
+        "baseline_accuracy": 0.581,
+        "labels": [
+          "Poor",
+          "Fair",
+          "Good",
+          "Excellent"
+        ],
+        "confusion_matrix": [
+          [
+            186,
+            4,
+            0,
+            0
+          ],
+          [
+            11,
+            350,
+            14,
+            0
+          ],
+          [
+            0,
+            10,
+            1144,
+            8
+          ],
+          [
+            0,
+            0,
+            13,
+            260
+          ]
+        ],
+        "support": {
+          "Poor": 190,
+          "Fair": 375,
+          "Good": 1162,
+          "Excellent": 273
+        }
+      },
+      "Stress_Level": {
+        "accuracy": 0.9795,
+        "macro_f1": 0.9666148130222806,
+        "baseline_accuracy": 0.7175,
+        "labels": [
+          "Low",
+          "Medium",
+          "High"
+        ],
+        "confusion_matrix": [
+          [
+            1417,
+            18,
+            0
+          ],
+          [
+            9,
+            356,
+            10
+          ],
+          [
+            0,
+            4,
+            186
+          ]
+        ],
+        "support": {
+          "Low": 1435,
+          "Medium": 375,
+          "High": 190
+        }
+      }
+    },
+    "both_correct": 0.9655
+  },
+  "decision_tree": {
+    "targets": {
+      "Sleep_Quality": {
+        "accuracy": 0.968,
+        "macro_f1": 0.961074554832746,
+        "baseline_accuracy": 0.581,
+        "labels": [
+          "Poor",
+          "Fair",
+          "Good",
+          "Excellent"
+        ],
+        "confusion_matrix": [
+          [
+            188,
+            2,
+            0,
+            0
+          ],
+          [
+            13,
+            343,
+            19,
+            0
+          ],
+          [
+            0,
+            10,
+            1137,
+            15
+          ],
+          [
+            0,
+            0,
+            5,
+            268
+          ]
+        ],
+        "support": {
+          "Poor": 190,
+          "Fair": 375,
+          "Good": 1162,
+          "Excellent": 273
+        }
+      },
+      "Stress_Level": {
+        "accuracy": 0.978,
+        "macro_f1": 0.963657267227983,
+        "baseline_accuracy": 0.7175,
+        "labels": [
+          "Low",
+          "Medium",
+          "High"
+        ],
+        "confusion_matrix": [
+          [
+            1427,
+            8,
+            0
+          ],
+          [
+            21,
+            341,
+            13
+          ],
+          [
+            0,
+            2,
+            188
+          ]
+        ],
+        "support": {
+          "Low": 1435,
+          "Medium": 375,
+          "High": 190
+        }
+      }
+    },
+    "both_correct": 0.967
+  },
+  "feature_importance": [
+    {
+      "feature": "Sleep_Hours",
+      "importance": 0.9484032637659343
+    },
+    {
+      "feature": "Coffee_Intake",
+      "importance": 0.01389750300399542
+    },
+    {
+      "feature": "Physical_Activity_Hours",
+      "importance": 0.009773428580358325
+    },
+    {
+      "feature": "BMI",
+      "importance": 0.009668522296520356
+    },
+    {
+      "feature": "Heart_Rate",
+      "importance": 0.008219216215360474
+    },
+    {
+      "feature": "Age",
+      "importance": 0.00788808084580734
+    },
+    {
+      "feature": "Gender_Male",
+      "importance": 0.00103339286720741
+    },
+    {
+      "feature": "Gender_Female",
+      "importance": 0.0009083508053321574
+    },
+    {
+      "feature": "Gender_Other",
+      "importance": 0.00020824161948412758
+    }
+  ]
+}

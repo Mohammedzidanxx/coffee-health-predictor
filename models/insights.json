@@ -1,0 +1,786 @@
+{
+  "generated_at": "2026-12-15T13:48:48+00:00",
+  "n_rows": 10000,
+  "quality_classes": [
+    "Poor",
+    "Fair",
+    "Good",
+    "Excellent"
+  ],
+  "stress_classes": [
+    "Low",
+    "Medium",
+    "High"
+  ],
+  "genders": [
+    "Female",
+    "Male",
+    "Other"
+  ],
+  "quality_counts": {
+    "Poor": 961,
+    "Fair": 2050,
+    "Good": 5637,
+    "Excellent": 1352
+  },
+  "stress_counts": {
+    "Low": 6989,
+    "Medium": 2050,
+    "High": 961
+  },
+  "gender_counts": {
+    "Female": 5001,
+    "Male": 4773,
+    "Other": 226
+  },
+  "sleep_hours": {
+    "bin_edges": [
+      3.0,
+      3.25,
+      3.5,
+      3.75,
+      4.0,
+      4.25,
+      4.5,
+      4.75,
+      5.0,
+      5.25,
+      5.5,
+      5.75,
+      6.0,
+      6.25,
+      6.5,
+      6.75,
+      7.0,
+      7.25,
+      7.5,
+      7.75,
+      8.0,
+      8.25,
+      8.5,
+      8.75,
+      9.0,
+      9.25,
+      9.5,
+      9.75,
+      10.0,
+      10.25
+    ],
+    "counts": {
+      "Poor": {
+        "bin_edges": [
+          3.0,
+          3.25,
+          3.5,
+          3.75,
+          4.0,
+          4.25,
+          4.5,
+          4.75,
+          5.0,
+          5.25,
+          5.5,
+          5.75,
+          6.0,
+          6.25,
+          6.5,
+          6.75,
+          7.0,
+          7.25,
+          7.5,
+          7.75,
+          8.0,
+          8.25,
+          8.5,
+          8.75,
+          9.0,
+          9.25,
+          9.5,
+          9.75,
+          10.0,
+          10.25
+        ],
+        "counts": [
+          26,
+          16,
+          38,
+          50,
+          137,
+          122,
+          264,
+          241,
+          67,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "Fair": {
+        "bin_edges": [
+          3.0,
+          3.25,
+          3.5,
+          3.75,
+          4.0,
+          4.25,
+          4.5,
+          4.75,
+          5.0,
+          5.25,
+          5.5,
+          5.75,
+          6.0,
+          6.25,
+          6.5,
+          6.75,
+          7.0,
+          7.25,
+          7.5,
+          7.75,
+          8.0,
+          8.25,
+          8.5,
+          8.75,
+          9.0,
+          9.25,
+          9.5,
+          9.75,
+          10.0,
+          10.25
+        ],
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          324,
+          361,
+          682,
+          550,
+          133,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "Good": {
+        "bin_edges": [
+          3.0,
+          3.25,
+          3.5,
+          3.75,
+          4.0,
+          4.25,
+          4.5,
+          4.75,
+          5.0,
+          5.25,
+          5.5,
+          5.75,
+          6.0,
+          6.25,
+          6.5,
+          6.75,
+          7.0,
+          7.25,
+          7.5,
+          7.75,
+          8.0,
+          8.25,
+          8.5,
+          8.75,
+          9.0,
+          9.25,
+          9.5,
+          9.75,
+          10.0,
+          10.25
+        ],
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          756,
+          613,
+          977,
+          644,
+          922,
+          521,
+          747,
+          364,
+          93,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "Excellent": {
+        "bin_edges": [
+          3.0,
+          3.25,
+          3.5,
+          3.75,
+          4.0,
+          4.25,
+          4.5,
+          4.75,
+          5.0,
+          5.25,
+          5.5,
+          5.75,
+          6.0,
+          6.25,
+          6.5,
+          6.75,
+          7.0,
+          7.25,
+          7.5,
+          7.75,
+          8.0,
+          8.25,
+          8.5,
+          8.75,
+          9.0,
+          9.25,
+          9.5,
+          9.75,
+          10.0,
+          10.25
+        ],
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          416,
+          251,
+          278,
+          133,
+          115,
+          49,
+          48,
+          22,
+          40
+        ]
+      }
+    },
+    "range": {
+      "Poor": [
+        3.0,
+        5.0
+      ],
+      "Fair": [
+        5.0,
+        6.0
+      ],
+      "Good": [
+        6.0,
+        8.0
+      ],
+      "Excellent": [
+        8.0,
+        10.0
+      ]
+    },
+    "mean": {
+      "Poor": 4.451925078043705,
+      "Fair": 5.576731707317073,
+      "Good": 6.924445627106618,
+      "Excellent": 8.593565088757396
+    }
+  },
+  "coffee": {
+    "box": {
+      "Poor": [
+        0.0,
+        1.9,
+        3.0,
+        4.0,
+        7.6
+      ],
+      "Fair": [
+        0.0,
+        1.7,
+        2.8,
+        3.8,
+        7.8
+      ],
+      "Good": [
+        0.0,
+        1.4,
+        2.4,
+        3.4,
+        8.2
+      ],
+      "Excellent": [
+        0.0,
+        1.0,
+        2.0,
+        2.925,
+        6.7
+      ]
+    },
+    "mean": {
+      "Poor": 2.9793964620187308,
+      "Fair": 2.7640487804878044,
+      "Good": 2.4467802022352316,
+      "Excellent": 2.0490384615384616
+    },
+    "sd": 1.450247609518075,
+    "gap": 0.9303580004802692
+  },
+  "corr": {
+    "labels": [
+      "Age",
+      "Coffee_Intake",
+      "Sleep_Hours",
+      "BMI",
+      "Heart_Rate",
+      "Physical_Activity_Hours"
+    ],
+    "z": [
+      [
+        1.0,
+        -0.012,
+        0.005,
+        0.009,
+        -0.0,
+        0.006
+      ],
+      [
+        -0.012,
+        1.0,
+        -0.19,
+        -0.008,
+        0.06,
+        0.005
+      ],
+      [
+        0.005,
+        -0.19,
+        1.0,
+        0.008,
+        -0.036,
+        -0.011
+      ],
+      [
+        0.009,
+        -0.008,
+        0.008,
+        1.0,
+        -0.009,
+        0.002
+      ],
+      [
+        -0.0,
+        0.06,
+        -0.036,
+        -0.009,
+        1.0,
+        -0.003
+      ],
+      [
+        0.006,
+        0.005,
+        -0.011,
+        0.002,
+        -0.003,
+        1.0
+      ]
+    ]
+  },
+  "gender_quality": {
+    "Female": {
+      "Poor": 480,
+      "Fair": 1028,
+      "Good": 2812,
+      "Excellent": 681
+    },
+    "Male": {
+      "Poor": 460,
+      "Fair": 978,
+      "Good": 2690,
+      "Excellent": 645
+    },
+    "Other": {
+      "Poor": 21,
+      "Fair": 44,
+      "Good": 135,
+      "Excellent": 26
+    }
+  },
+  "gender_quality_pct": {
+    "Female": {
+      "Poor": 9.598080383923214,
+      "Fair": 20.555888822235552,
+      "Good": 56.22875424915017,
+      "Excellent": 13.617276544691062
+    },
+    "Male": {
+      "Poor": 9.637544521265452,
+      "Fair": 20.490257699560026,
+      "Good": 56.35868426566101,
+      "Excellent": 13.513513513513514
+    },
+    "Other": {
+      "Poor": 9.29203539823009,
+      "Fair": 19.469026548672566,
+      "Good": 59.73451327433628,
+      "Excellent": 11.504424778761061
+    }
+  },
+  "quality_stress": {
+    "Poor": {
+      "Low": 0,
+      "Medium": 0,
+      "High": 961
+    },
+    "Fair": {
+      "Low": 0,
+      "Medium": 2050,
+      "High": 0
+    },
+    "Good": {
+      "Low": 5637,
+      "Medium": 0,
+      "High": 0
+    },
+    "Excellent": {
+      "Low": 1352,
+      "Medium": 0,
+      "High": 0
+    }
+  },
+  "distributions": {
+    "Age": {
+      "bin_edges": [
+        18.0,
+        22.0,
+        26.0,
+        30.0,
+        34.0,
+        38.0,
+        42.0,
+        46.0,
+        50.0,
+        54.0,
+        58.0,
+        62.0,
+        66.0,
+        70.0,
+        74.0,
+        78.0
+      ],
+      "counts": [
+        1393,
+        900,
+        1095,
+        1266,
+        1346,
+        1213,
+        986,
+        741,
+        480,
+        302,
+        155,
+        69,
+        31,
+        19,
+        2
+      ]
+    },
+    "BMI": {
+      "bin_edges": [
+        14.0,
+        15.5,
+        17.0,
+        18.5,
+        20.0,
+        21.5,
+        23.0,
+        24.5,
+        26.0,
+        27.5,
+        29.0,
+        30.5,
+        32.0,
+        33.5,
+        35.0,
+        36.5,
+        38.0,
+        39.5
+      ],
+      "counts": [
+        162,
+        237,
+        420,
+        704,
+        1083,
+        1344,
+        1497,
+        1472,
+        1192,
+        853,
+        560,
+        280,
+        121,
+        47,
+        16,
+        11,
+        1
+      ]
+    },
+    "Heart_Rate": {
+      "bin_edges": [
+        55.0,
+        59.0,
+        63.0,
+        67.0,
+        71.0,
+        75.0,
+        79.0,
+        83.0,
+        87.0,
+        91.0,
+        95.0,
+        99.0,
+        103.0,
+        107.0,
+        111.0
+      ],
+      "counts": [
+        623,
+        954,
+        1307,
+        1559,
+        1570,
+        1336,
+        967,
+        593,
+        333,
+        149,
+        53,
+        17,
+        4,
+        2
+      ]
+    },
+    "Physical_Activity_Hours": {
+      "bin_edges": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0,
+        8.0,
+        9.0,
+        10.0,
+        11.0,
+        12.0,
+        13.0,
+        14.0,
+        15.0
+      ],
+      "counts": [
+        618,
+        663,
+        673,
+        694,
+        673,
+        660,
+        636,
+        688,
+        686,
+        659,
+        678,
+        680,
+        655,
+        642,
+        695
+      ]
+    }
+  },
+  "distribution_means": {
+    "Age": 34.9491,
+    "BMI": 23.986859999999997,
+    "Heart_Rate": 70.6178,
+    "Physical_Activity_Hours": 7.487040000000001
+  },
+  "distribution_ranges": {
+    "Age": [
+      18.0,
+      80.0
+    ],
+    "BMI": [
+      15.0,
+      38.2
+    ],
+    "Heart_Rate": [
+      50.0,
+      109.0
+    ],
+    "Physical_Activity_Hours": [
+      0.0,
+      15.0
+    ]
+  },
+  "takeaways": {
+    "en": {
+      "sleep_hours": [
+        "Sleep quality is a rule, not an outcome: every row under 5 hours is Poor, 5 to 6 is Fair, 6 to 8 is Good, and 8 or more is Excellent.",
+        "The four classes barely overlap. Poor sleeps 3.0-5.0h (mean 4.45), Fair 5.0-6.0h (5.58), Good 6.0-8.0h (6.92), Excellent 8.0-10.0h (8.59).",
+        "Only 275 rows (2.8%) sit on 5.0, 6.0 or 8.0 hours, the three values where two classes meet, which is why the model tops out near 97% rather than 100%."
+      ],
+      "quality_counts": [
+        "Good is the majority class at 5,637 rows (56.4%).",
+        "Poor is the rarest at 961 (9.6%), so a model that always answers Good already scores 56.4%. That is the baseline every accuracy number here is measured against."
+      ],
+      "stress_counts": [
+        "Low stress covers 69.9% of the data, Medium 20.5%, High 9.6%.",
+        "The counts match the sleep-quality counts exactly: Low 6,989 equals Good plus Excellent, Medium 2,050 equals Fair, High 961 equals Poor."
+      ],
+      "coffee": [
+        "Coffee intake does move with sleep quality, but only slightly: 2.98 cups a day for the Poor group down to 2.05 for the Excellent group, a gap of 0.93 cups.",
+        "The spread inside each group is about 1.45 cups, far wider than that 0.93-cup gap, so coffee separates the groups only weakly.",
+        "That is why the model gives coffee about 1.4% of its decision weight while sleep hours takes almost all of it."
+      ],
+      "corr": [
+        "Nothing here is strongly related to anything else: the largest correlation between two numeric features is 0.19.",
+        "Caffeine_mg was left out of this matrix and of the model: it is Coffee_Intake multiplied by 95 mg, correlated 0.9998, so it carried no extra information.",
+        "With no feature interactions to learn, the whole signal lives in sleep hours."
+      ],
+      "importance": [
+        "Sleep hours alone carries 94.8% of the decision weight.",
+        "Behind it: coffee intake 1.4%, physical activity 1.0%, BMI 1.0%, heart rate 0.8% and age 0.8%.",
+        "The three gender columns together add 0.2%. The six lifestyle inputs share the other 5.2%, which is why moving them shifts the probability by a few points instead of flipping the answer."
+      ],
+      "gender": [
+        "Gender is balanced: 5,001 Female, 4,773 Male, 226 Other.",
+        "The sleep-quality mix is nearly identical across the three groups (Good is 56.2% of Female rows, 56.4% of Male, 59.7% of Other).",
+        "Gender contributes about 0.1% of the model's decision weight, which is what you would expect from a column the data generator never used."
+      ],
+      "quality_stress": [
+        "The two targets are one variable in disguise: Poor maps to High, Fair to Medium, and Good or Excellent to Low, with no exceptions in 10,000 rows.",
+        "So predicting both is redundant by construction, and the app shows both only because that is what the notebook set out to model.",
+        "It also means the stress model inherits the sleep-hours rule, which is why its accuracy looks high."
+      ],
+      "distributions": [
+        "Age runs 18 to 80 with a mean of 34.9.",
+        "BMI averages 24.0 (range 15.0 to 38.2) and resting heart rate averages 70.6 bpm.",
+        "Weekly activity averages 7.5 hours. All four are close to symmetric with no outliers worth trimming, so the notebook's IQR step was not needed in the end."
+      ]
+    },
+    "ar": {
+      "sleep_hours": [
+        "جودة النوم قاعدة مش نتيجة: كل سطر أقل من 5 ساعات Poor، ومن 5 لـ 6 Fair، ومن 6 لـ 8 Good، و8 ساعات أو أكتر Excellent.",
+        "الأربع فئات بالكاد بتتقاطع. Poor بينام 3.0-5.0 ساعة (متوسط 4.45)، وFair 5.0-6.0 (5.58)، وGood 6.0-8.0 (6.92)، وExcellent 8.0-10.0 (8.59).",
+        "275 سطر بس (2.8%) واقعين عند 5.0 أو 6.0 أو 8.0 ساعات، وهي التلات قيم اللي فئتين بيتقابلوا فيها، وده السبب إن دقة الموديل بتقف عند 97% مش 100%."
+      ],
+      "quality_counts": [
+        "Good هي الفئة الأكبر: 5,637 سطر (56.4%).",
+        "Poor هي الأقل: 961 (9.6%). يعني موديل بيجاوب Good دايمًا بيوصل 56.4%، وده الأساس اللي بنقيس عليه كل أرقام الدقة هنا."
+      ],
+      "stress_counts": [
+        "التوتر المنخفض 69.9% من البيانات، والمتوسط 20.5%، والمرتفع 9.6%.",
+        "الأرقام مطابقة لتوزيع جودة النوم بالظبط: Low 6,989 = Good + Excellent، وMedium 2,050 = Fair، وHigh 961 = Poor."
+      ],
+      "coffee": [
+        "القهوة بتتحرك مع جودة النوم بس بشكل ضعيف: 2.98 فنجان في اليوم لمجموعة Poor مقابل 2.05 لمجموعة Excellent، فرق 0.93 فنجان.",
+        "التشتت جوه كل مجموعة حوالي 1.45 فنجان، أكبر بكتير من الفرق ده، فالقهوة بتفرّق بين المجموعات بشكل ضعيف.",
+        "عشان كده الموديل بيدي القهوة حوالي 1.4% من وزن القرار، وساعات النوم بتاخد الباقي كله تقريبًا."
+      ],
+      "corr": [
+        "مفيش ارتباط قوي بين أي فيتشرين: أكبر معامل ارتباط بين عمودين رقميين هو 0.19.",
+        "Caffeine_mg مش في المصفوفة ولا في الموديل: هو Coffee_Intake × 95 مجم، بارتباط 0.9998، يعني مفيش معلومة زيادة فيه.",
+        "وبما إن مفيش تفاعلات تتعلم، الإشارة كلها في ساعات النوم."
+      ],
+      "importance": [
+        "ساعات النوم لوحدها حوالي 94.8% من وزن القرار.",
+        "بعدها: القهوة 1.4%، والنشاط البدني 1.0%، ومؤشر كتلة الجسم 1.0%، والنبض 0.8%، والعمر 0.8%.",
+        "تلات أعمدة النوع مع بعض 0.2%. الستة مدخلات التانية بتتقاسم الـ 5.2% الباقية، وعشان كده تحريكهم بيغيّر الاحتمال بنسبة صغيرة مش بيقلب النتيجة."
+      ],
+      "gender": [
+        "النوع متوازن: 5,001 أنثى، و4,773 ذكر، و226 Other.",
+        "توزيع جودة النوم شبه متطابق بين التلاتة (Good هي 56.2% من الأنثى، و56.4% من الذكر، و59.7% من Other).",
+        "وزن النوع في قرار الموديل حوالي 0.1%، وده متوقع من عمود البيانات نفسها مش مستخدماه."
+      ],
+      "quality_stress": [
+        "الهدفين في الحقيقة متغير واحد: Poor = High، وFair = Medium، وGood أو Excellent = Low، من غير أي استثناء في 10,000 سطر.",
+        "يعني التنبؤ بالاتنين زيادة عن الحاجة، والتطبيق بيعرضهم لأن ده اللي النوتبوك اتبنى عليه.",
+        "وكمان معناه إن موديل التوتر بيورث قاعدة ساعات النوم، وده سبب إن دقته شكلها عالية."
+      ],
+      "distributions": [
+        "العمر من 18 لـ 80 بمتوسط 34.9.",
+        "مؤشر كتلة الجسم متوسطه 24.0 (من 15.0 لـ 38.2)، ونبض الراحة متوسطه 70.6 نبضة.",
+        "النشاط الأسبوعي متوسطه 7.5 ساعة. الأربعة قريبين من التماثل ومفيش شواذ تستاهل الحذف، فخطوة الـ IQR في النوتبوك ما كانتش لازمة في الآخر."
+      ]
+    }
+  }
+}

@@ -19,5 +19,5 @@ Thumbs.db
 .vscode/
 .idea/
 
-# Streamlit cache
-.streamlit/
+# Streamlit: keep the theme config, ignore local secrets
+.streamlit/secrets.toml
